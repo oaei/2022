@@ -53,7 +53,9 @@ Web page content
 
 <h2><a name="participants">Participants</a></h2><a name="participants">
 <p>
-This year, there were 11 participants (ALIN, ALIOn /A-LIOn/, AMD, ATMatcher, GraphMatcher, KGMatcher+, LogMap, LogMapLt, LSMatch, Matcha, and SEBMatcher) that managed to generate meaningful output. These are the matchers that were submitted with the ability to run the Conference Track. GraphMatcher has been submitted after the deadline. LSMatch participated with older version (without property and instance matching) in comparsion with participation in other OAEI 2022 tracks. SEBMatcher has been used directly from its endpoint due to problems running it via MELT.
+This year, there were 11 participants (ALIN, ALIOn /A-LIOn/, AMD, ATMatcher, GraphMatcher, KGMatcher+, LogMap, LogMapLt, LSMatch, Matcha, and SEBMatcher) that managed to generate meaningful output. These are the matchers that were submitted with the ability to run the Conference Track. 
+ALIN, ALIOn, GraphMatcher, Matcha, and SEBMatcher are five new matcheres participating in this year.
+GraphMatcher has been submitted after the deadline. LSMatch participated with older version (without property and instance matching) in comparsion with participation in other OAEI 2022 tracks. SEBMatcher has been used directly from its endpoint due to problems running it via MELT.
 <!-- We also provide comparison with tools that participated in previous years of OAEI in terms of the highest average F1-measure. -->
 </p>
 
@@ -260,45 +262,64 @@ negative.
 </p>
 
 <h4><a name="uncresults">Results</a></h4>
-<p><!--Below is a graph showing the F-measure, precision, and recall of the different alignment systems when evaluated using the sharp (s), discrete uncertain (d)
+<p>
+Below is a graph showing the F-measure, precision, and recall of the different alignment systems when evaluated using the sharp (s), discrete uncertain (d)
 and continuous uncertain (c) metrics, along with a table containing the same information. The results from this year show that more systems are assigning
-nuanced confidence values to the matches they produce.</p>
-<img src="eval_data/uncertainGraph.png" alt="graph for uncertain reference alignment based evalation">
-<img src="eval_data/uncra1-M3.png" alt="results for uncertain reference alignment based evalation">
+nuanced confidence values to the matches they produce.
+</p>
+<img src="eval_data/uncertainGraphx.png" alt="graph for uncertain reference alignment based evalation">
+<img src="eval_data/uncra1-M3x.png" alt="results for uncertain reference alignment based evalation">
 
-<p>This year, out of the 14 alignment systems, 6 (AMD, KGMatcher, LogMapLt,
-LSMatcher, OTMapOnto, TOM) use 1.0 as the confidence value for all matches
-they identify. The remaining 8 systems (ALOD2Vec, AML, ATMatcher, Fine-
-TOM, GMap, Lily, LogMap, Wiktionary) have a wide variation of confidence
-values.-->
-TBA
+
+<p>
+This year, out of the 11 alignment systems, 7 (ALIN, ALION, AMD, KGMatcher+,
+LogMapLt, LSMatch, SEBMatcher) use 1.0 as the confidence value
+for all matches they identify. The remaining 4 systems (ATMatcher, GraphMatcher, LogMap, Matcha) have a wide variation of confidence values.
 </p>
 
 <h4><a name="uncdiscussion">Discussion for Evaluation Based on the Uncertain Reference Alignments</a></h4>
 <p>
-<!--When comparing the performance of the matchers on the uncertain reference alignments versus that on the sharp version, we see that in the discrete case
-all matchers, except Lily and OTMapOnto, performed the same or better in terms of F-measure (Lily's F-measure dropped almost to 0, and OTMapOnto's F-measure slightly dropped from 0.35 to 0.33). Changes in F-measure of discrete cases ranged from -1 to 16 percent over the sharp reference alignment. This was
-predominantly driven by increased recall, which is a result of the presence of fewer 'controversial' matches in the uncertain version of the reference alignment.-->
-TBA
-</p>
-
-<!--<p>
-The performance of the matchers with confidence values always 1.0 is very similar regardless of whether a discrete or continuous evaluation methodology is
-used, because many of the matches they find are the ones that the experts had high agreement about, while the ones they missed were the more controversial
-matches. AML produces a fairly wide range of confidence values and has the highest F-measure under both the continuous and discrete evaluation methodologies, indicating that this system's confidence evaluation does a good job of refl
-ecting cohesion among experts on this task. Of the remaining systems, 6
-(ALOD2Vec, AML, FineTOM, Gmap, LogMap, OTMapOnto) have relatively small drops in F-measure when moving from discrete to continuous evaluation.
-Lily's performance drops drastically under the discrete and continuous evaluation methodologies comparing to the sharp one. This is because the matcher
-assigns low confidence values to some matches in which the labels are equivalent strings, which many crowdsourcers agreed with unless there was a compelling
-technical reason not to. This hurts recall significantly. Lily only outputs 15 out of 21 alignments.
+When comparing the performance of the matchers on the uncertain reference
+alignments versus that on the sharp version, we see that in the discrete case
+all matchers performed the same or better in terms of F-measure. Changes in
+F-measure of discrete cases ranged from 3 to 18 percent over the sharp reference
+alignment. ALION is the system whose performance surges most (18%),
+followed by KGMatcher+ (16%) and LSMatch (16%). This was predominantly driven by increased recall, which is a result of the presence of fewer ’controversial’
+matches in the uncertain version of the reference alignment.
 </p>
 
 <p>
-There are 6 systems from this year also participated last year, and thus we are again able to make some comparisons over time. The F-measures of these
-6 systems essentially held almost constant when evaluated against the uncertain reference alignments. AMD, ATMacther, FineTOM, GMap, KGMatcher,
-LSMatcher, OTMapOnto, TOM are 8 new systems participating in this year. AMD's performance increases 14 percent in discrete case and 16 percent in continuous case in terms of F-measure over the sharp reference alignment from 0.58 to 0.66 and 0.67 respectively, which it is mainly driven by increased recall. ATMatcher, FineTOM, GMap, KGMatcher, and TOM perform slightly better in both discrete and continuous cases compared to sharp case in term of F-measure.
-This is also mostly driven by increased recall. From the results, OTMapOnto output low precision among three different versions of reference alignment in general because it assigns all matches with 1.0 condence value even the labels of two entities have low string similarity. Reasonably, it achieves slightly better recall from sharp to discrete and continuous cases, but the precision and F-measure both drop slightly.
-</p>-->
+The performance of the matchers with confidence values always 1.0 is very
+similar regardless of whether a discrete or continuous evaluation methodology
+is used, because many of the matches they find are the ones that the experts
+had high agreement about, while the ones they missed were the more controversial
+matches. GraphMatcher produces the highest F-measure under both the
+continuous (72%) and discrete (72%) evaluation methodologies, indicating that
+this system’s confidence evaluation does a good job of reflecting cohesion among
+experts on this task. Of the remaining systems, LogMap has relatively small
+drops in F-measure when moving from discrete to continuous evaluation, while
+Matcha drops 14 percent in F-measure.
+</p>
+
+<p>
+There are 6 systems from this year also participated last year, and thus we
+are again able to make some comparisons over time. The F-measures of these 6
+systems essentially held almost constant when evaluated against the uncertain
+reference alignments. ALIN, ALION, GraphMatcher, Matcha, SEBMatcher are
+5 new systems participating in this year. ALION’s performance increases 18 percent
+in discrete case and 20 percent in continuous case in terms of F-measure over
+the sharp reference alignment from 0.34 to 0.40 and 0.41 respectively, which it is
+mainly driven by increased recall. ALIN, GraphMatcher, and SEBMatcher also
+perform significantly better in both discrete and continuous cases compared to
+sharp case in term of F-measure. This is also mostly driven by increased recall.
+From the results, Matcha outputs low precision and recall among three different
+versions of reference alignment in general because it assigns the threshold to
+zero and the matches with relatively high confidence value even the labels of
+two entities have low string similarity, for example, “hasBid” and “hasPart” has
+similarity over 0.63 and “addedBy” and “awarded by” also have similarity over
+0.66. Reasonably, it achieves slightly better recall from sharp to discrete case
+(13%), but the precision and F-measure both drop slightly.
+</p>
 
 <h3><a name="logical">Evaluation Based on Logical Reasoning</a></h3>
 <p>
