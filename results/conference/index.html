@@ -9,10 +9,14 @@
 </style>
 <script type="text/javascript" class="init">
     $(document).ready(function() {
-	$('#tab').dataTable({
+	$('#tab-rar2-M3').dataTable({
 	  "paging":   false,
 	  "info":     false
         });
+    $('#tab').dataTable({
+	  "paging":   false,
+	  "info":     false
+        });    
     } );
 </script>
 <script src="eval_data/prompt.js"></script></head><body>
@@ -53,9 +57,9 @@ Web page content
 
 <h2><a name="participants">Participants</a></h2><a name="participants">
 <p>
-This year, there were 11 participants (ALIN, ALIOn /A-LIOn/, AMD, ATMatcher, GraphMatcher, KGMatcher+, LogMap, LogMapLt, LSMatch, Matcha, and SEBMatcher) that managed to generate meaningful output. These are the matchers that were submitted with the ability to run the Conference Track. 
-ALIN, ALIOn, GraphMatcher, Matcha, and SEBMatcher are five new matcheres participating in this year.
-GraphMatcher has been submitted after the deadline. LSMatch participated with older version (without property and instance matching) in comparsion with participation in other OAEI 2022 tracks. SEBMatcher has been used directly from its endpoint due to problems running it via MELT.
+This year, there were 12 participants (ALIN, ALIOn /A-LIOn/, AMD, ATMatcher, GraphMatcher, KGMatcher+, LogMap, LogMapLt, LSMatch, Matcha, SEBMatcher, and TOMATO) that managed to generate meaningful output. These are the matchers that were submitted with the ability to run the Conference Track. 
+ALIN, ALIOn, GraphMatcher, Matcha, SEBMatcher, and TOMATO are six new matcheres participating in this year.
+GraphMatcher and TOMATO have been submitted after the deadline. LSMatch participated with older version (without property and instance matching) in comparsion with participation in other OAEI 2022 tracks. SEBMatcher has been used directly from its endpoint due to problems running it via MELT.
 <!-- We also provide comparison with tools that participated in previous years of OAEI in terms of the highest average F1-measure. -->
 </p>
 
@@ -81,7 +85,26 @@ We have three variants of crisp reference alignments (the confidence values for 
 <b>Here, we only publish the results based on the main (blind) reference alignment (rar2-M3). This will also be used within the synthesis paper.</b>
 </p>
 <h4><a name="rar2-M3">rar2-M3</a></h4>
-<img src="eval_data/rar2-M3x.png" alt="rar2-M3">
+<!-- <img src="eval_data/rar2-M3x.png" alt="rar2-M3"> -->
+
+<table id="tab-rar2-M3" class="display" cellspacing="0" width="80%">
+<thead><tr><th>Matcher</th> <th>Threshold</th> <th>Precision</th> <th>F.5-measure</th> <th>F1-measure</th> <th>F2-measure</th> <th>Recall</th></tr></thead><tbody>
+<tr><td>SEBMatcher</td><td>0.0</td><td> 0.79</td><td> 0.7</td><td> 0.6</td><td> 0.52</td><td> 0.48</td></tr>
+<tr><td>StringEquiv</td><td>0.0</td><td> 0.76</td><td> 0.65</td><td> 0.53</td><td> 0.45</td><td> 0.41</td></tr>
+<tr><td>Matcha</td><td>0.0</td><td> 0.37</td><td> 0.2</td><td> 0.12</td><td> 0.08</td><td> 0.07</td></tr>
+<tr><td>LogMapLt</td><td>0.0</td><td> 0.68</td><td> 0.62</td><td> 0.56</td><td> 0.5</td><td> 0.47</td></tr>
+<tr><td>LSMatch</td><td>0.0</td><td> 0.83</td><td> 0.69</td><td> 0.55</td><td> 0.46</td><td> 0.41</td></tr>
+<tr><td>ATMatcher</td><td>0.0</td><td> 0.69</td><td> 0.64</td><td> 0.59</td><td> 0.54</td><td> 0.51</td></tr>
+<tr><td>ALIOn</td><td>0.0</td><td> 0.66</td><td> 0.44</td><td> 0.3</td><td> 0.22</td><td> 0.19</td></tr>
+<tr><td>AMD</td><td>0.0</td><td> 0.82</td><td> 0.68</td><td> 0.55</td><td> 0.46</td><td> 0.41</td></tr>
+<tr><td>ALIN</td><td>0.0</td><td> 0.82</td><td> 0.7</td><td> 0.57</td><td> 0.48</td><td> 0.44</td></tr>
+<tr><td>LogMap</td><td>0.0</td><td> 0.76</td><td> 0.71</td><td> 0.64</td><td> 0.59</td><td> 0.56</td></tr>
+<tr><td>KGMatcher+</td><td>0.0</td><td> 0.83</td><td> 0.67</td><td> 0.52</td><td> 0.43</td><td> 0.38</td></tr>
+<tr><td>edna</td><td>0.0</td><td> 0.74</td><td> 0.66</td><td> 0.56</td><td> 0.49</td><td> 0.45</td></tr>
+<tr><td>GraphMatcher</td><td>0.0</td><td> 0.75</td><td> 0.7</td><td> 0.63</td><td> 0.58</td><td> 0.55</td></tr>
+<tr><td>TOMATO</td><td>0.0</td><td> 0.09</td><td> 0.11</td><td> 0.16</td><td> 0.28</td><td> 0.6</td></tr>
+</tbody></table>
+
 <p>For the crisp reference alignment evaluation you can see <a href="eval.html" target="_new">more details</a> - for each reference alignment we provide three evaluation variants.</p>
 <!--
 <ul>
@@ -120,7 +143,7 @@ In order to provide some context for understanding matchers performance, we incl
 
 <h4><a name="discussion">Discussion for Evaluation Based on Crisp Reference Alignments</a></h4>
 <p>
-With regard to two baselines we can group tools according to matcher's position (above best edna baseline, above StringEquiv baseline, below StringEquiv baseline). Regarding tools position, there is slight difference between ra1-M3 and ra2-M3. The first six positions remain unchanged. In ra1-M3, ra2-M3 and rar2-M3, there are six matchers above edna baseline (ALIN, ATMatcher, GraphMatcher, LogMap, LogMapLt, and SEBMatcher), two matchers above StringEquiv baseline (AMD, LSMatch), and three matchers below StringEquiv baseline (ALIOn, KGMatcher+, and Matcha). Since rar2 is not only consistency violation free (as ra2) but also conservativity violation free, we consider the rar2 as main reference alignment for this year. It will also be used within the synthesis paper.
+With regard to two baselines we can group tools according to matcher's position (above best edna baseline, above StringEquiv baseline, below StringEquiv baseline). Regarding tools position, there is slight difference between ra1-M3 and ra2-M3. The first six positions remain unchanged. In ra1-M3, ra2-M3 and rar2-M3, there are six matchers above edna baseline (ALIN, ATMatcher, GraphMatcher, LogMap, LogMapLt, and SEBMatcher), two matchers above StringEquiv baseline (AMD, LSMatch), and four matchers below StringEquiv baseline (ALIOn, KGMatcher+, TOMATO, and Matcha). Since rar2 is not only consistency violation free (as ra2) but also conservativity violation free, we consider the rar2 as main reference alignment for this year. It will also be used within the synthesis paper.
 </p>
 <p>
 Based on the evaluation variants M1 and M2, seven matchers (AMD, ALIN, ALIOn, ATMatcher, KGMatcher+, LSMatch, and SEBMatcher) do not match properties at all. On the other side, Matcha does not match classes at all, while it dominates in matching properties. 
@@ -331,7 +354,7 @@ Table below summarizes statistics per matcher. There are number of alignments (#
 <p>
 <!--TODO-->
 Comparing to the last year almost the same number of tools (ALIN, KGMatcher+, LogMap and LSMatch) have no consistency principle violation while five tools have some consistency principle violations. 
-Conservativity principle violations are made by all tools but they all have low numbers (less than 100).
+Conservativity principle violations are made by all tools but they have low numbers (less than 100).
 However, we should note that these conservativity principle violations can be "false positives" since the entailment in the aligned ontology can be correct although it was not derivable in the single input ontologies.
 </p>
 
@@ -427,6 +450,22 @@ However, we should note that these conservativity principle violations can be "f
     <td>24</td>
     <td>1.14</td>
    </tr>
+   <tr>
+    <td>SEBMatcher</td>
+    <td>4</td>
+    <td>6</td>
+    <td>0.29</td>
+    <td>50</td>
+    <td>2.38</td>
+   </tr>
+   <tr>
+    <td>TOMATO</td>
+    <td>15</td>
+    <td>4</td>
+    <td>0.25</td>
+    <td>777</td>
+    <td>48.56</td>
+   </tr>
   </tbody>
 </table>
 
@@ -435,16 +474,16 @@ However, we should note that these conservativity principle violations can be "f
 <p>Here we list ten most frequent unsatisfiable classes appeared after ontologies merge by any tool. Five tools generated incoherent alignments.</p>
 
 <pre>
-ekaw#Rejected_Paper - 4
-ekaw#Evaluated_Paper - 4
-ekaw#Contributed_Talk - 4
-ekaw#Camera_Ready_Paper - 4
-ekaw#Accepted_Paper - 4
-ekaw#Poster_Session - 3
-ekaw#Demo_Session - 3
-iasted#Sponzorship - 2
-iasted#Sponsor_company_house - 2
-iasted#Sponsor_city - 2
+ekaw#Rejected_Paper - 6
+ekaw#Evaluated_Paper - 6
+ekaw#Contributed_Talk - 6
+ekaw#Camera_Ready_Paper - 6
+ekaw#Accepted_Paper - 6
+ekaw#Poster_Session - 5
+ekaw#Demo_Session - 5
+ekaw#Workshop_Session - 4
+ekaw#Session - 4
+ekaw#Review - 4
 </pre>
 
 <!--<pHere we list ten most frequent unsatisfiable classes appeared after ontologies merge by ontology pairs. These unsatisfiable classes were appeared in all ontology pairs for given ontology:</p>
@@ -491,7 +530,7 @@ iasted#Sponzorship, http://iasted#Registration_fee - 2
 <h3><a name="dbpedia">Experiment and Evaluation of DBpedia to OntoFarm Ontologies Matching</a></h3>
 <p>For this subtrack we have three experimental test cases with regard to matching the cross-domain DBpedia ontology to three OntoFarm ontologies. We merely focus on entities of DBpedia ontology (dbo) from DBpedia namespace (therefore we prepared filtered DBpedia ontology - this is different than the last year), i.e. http://dbpedia.org/ontology/ and three selected ontologies from OntoFarm: confof, ekaw, sigkdd. as explained in [5].</p>
 
-<p>Out of 11 systems 6 managed to match dbpedia to OntoFarm ontologies (ATMatcher, KGMatcher+, LogMap, LogMapLt, LSMatch, and Matcha).</p>
+<p>Out of 12 systems 6 managed to match dbpedia to OntoFarm ontologies (ATMatcher, KGMatcher+, LogMap, LogMapLt, LSMatch, and Matcha).</p>
 <p>We evaluated alignments from the systems and the results are in the table below. Additionally, we added two baselines: StringEquiv is a string matcher based on string equality applied on local names of entities which were lowercased and edna (string editing distance matcher).</p>
 <img src="eval_data/dbpedia-results.png" alt="dbpedia evaluation results">
 <p>We can see four systems perform better than two baselines. LogMap dominates with 0.61 of F1-measure. Most systems achieve lower scores of measures than in the case of matching domain ontologies except KGMatcher+. This shows that these test cases are more difficult for traditional ontology matching systems.

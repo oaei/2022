@@ -9,10 +9,42 @@
 </style>
 <script type="text/javascript" class="init">
     $(document).ready(function() {
-	$('#tab').dataTable({
-	  "paging":   false,
-	  "info":     false
-        });
+        $('#tab-ra1-M1').dataTable({
+        "paging":   false,
+        "info":     false
+            });
+        $('#tab-ra1-M2').dataTable({
+        "paging":   false,
+        "info":     false
+            });
+        $('#tab-ra1-M3').dataTable({
+        "paging":   false,
+        "info":     false
+            });
+        $('#tab-ra2-M1').dataTable({
+        "paging":   false,
+        "info":     false
+            });
+        $('#tab-ra2-M2').dataTable({
+        "paging":   false,
+        "info":     false
+            });
+        $('#tab-ra2-M3').dataTable({
+        "paging":   false,
+        "info":     false
+            });
+        $('#tab-rar2-M1').dataTable({
+        "paging":   false,
+        "info":     false
+            });
+        $('#tab-rar2-M2').dataTable({
+        "paging":   false,
+        "info":     false
+            });
+        $('#tab-rar2-M3').dataTable({
+        "paging":   false,
+        "info":     false
+            });
     } );
 </script>
 <script src="eval_data/prompt.js"></script></head><body>
@@ -91,47 +123,207 @@ In the tables below, there are results of all 10 tools with regard to all combin
 <h4><a name="ra1-M1">ra1-M1</a></h4>
 <p><a href="#crisp-ra">[back to explanation]</a></p>
 
-<img src="eval_data/ra1-M1x.png" alt="ra1-M1">
+<!-- <img src="eval_data/ra1-M1x.png" alt="ra1-M1"> -->
+<table id="tab-ra1-M1" class="display" cellspacing="0" width="80%">
+<thead><tr><th>Matcher</th> <th>Threshold</th> <th>Precision</th> <th>F.5-measure</th> <th>F1-measure</th> <th>F2-measure</th> <th>Recall</th></tr></thead><tbody>
+<tr><td>SEBMatcher</td><td>0.0</td><td> 0.84</td><td> 0.77</td><td> 0.69</td><td> 0.63</td><td> 0.59</td></tr>
+<tr><td>StringEquiv</td><td>0.0</td><td> 0.88</td><td> 0.76</td><td> 0.64</td><td> 0.55</td><td> 0.5</td></tr>
+<tr><td>Matcha</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>LogMapLt</td><td>0.0</td><td> 0.84</td><td> 0.76</td><td> 0.66</td><td> 0.58</td><td> 0.54</td></tr>
+<tr><td>LSMatch</td><td>0.0</td><td> 0.88</td><td> 0.76</td><td> 0.64</td><td> 0.55</td><td> 0.5</td></tr>
+<tr><td>ATMatcher</td><td>0.51</td><td> 0.81</td><td> 0.75</td><td> 0.68</td><td> 0.62</td><td> 0.59</td></tr>
+<tr><td>ALIOn</td><td>0.0</td><td> 0.75</td><td> 0.54</td><td> 0.38</td><td> 0.29</td><td> 0.25</td></tr>
+<tr><td>AMD</td><td>0.0</td><td> 0.87</td><td> 0.76</td><td> 0.64</td><td> 0.55</td><td> 0.5</td></tr>
+<tr><td>ALIN</td><td>0.0</td><td> 0.88</td><td> 0.79</td><td> 0.68</td><td> 0.59</td><td> 0.55</td></tr>
+<tr><td>LogMap</td><td>0.0</td><td> 0.84</td><td> 0.79</td><td> 0.72</td><td> 0.66</td><td> 0.63</td></tr>
+<tr><td>KGMatcher+</td><td>0.0</td><td> 0.88</td><td> 0.75</td><td> 0.61</td><td> 0.52</td><td> 0.47</td></tr>
+<tr><td>edna</td><td>0.0</td><td> 0.88</td><td> 0.78</td><td> 0.67</td><td> 0.59</td><td> 0.54</td></tr>
+<tr><td>GraphMatcher</td><td>0.0</td><td> 0.82</td><td> 0.77</td><td> 0.71</td><td> 0.65</td><td> 0.62</td></tr>
+<tr><td>TOMATO</td><td>0.0</td><td> 0.1</td><td> 0.12</td><td> 0.17</td><td> 0.31</td><td> 0.68</td></tr>
+</tbody></table>
 
 <h4><a name="ra1-M2">ra1-M2</a></h4>
 <p><a href="#crisp-ra">[back to explanation]</a></p>
 
-<img src="eval_data/ra1-M2x.png" alt="ra1-M2">
+<!-- <img src="eval_data/ra1-M2x.png" alt="ra1-M2"> -->
+<table id="tab-ra1-M2" class="display" cellspacing="0" width="80%">
+<thead><tr><th>Matcher</th> <th>Threshold</th> <th>Precision</th> <th>F.5-measure</th> <th>F1-measure</th> <th>F2-measure</th> <th>Recall</th></tr></thead><tbody>
+<tr><td>SEBMatcher</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>StringEquiv</td><td>0.0</td><td> 0.07</td><td> 0.05</td><td> 0.03</td><td> 0.02</td><td> 0.02</td></tr>
+<tr><td>Matcha</td><td>0.76</td><td> 0.49</td><td> 0.48</td><td> 0.47</td><td> 0.47</td><td> 0.46</td></tr>
+<tr><td>LogMapLt</td><td>0.0</td><td> 0.24</td><td> 0.24</td><td> 0.23</td><td> 0.22</td><td> 0.22</td></tr>
+<tr><td>LSMatch</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>ATMatcher</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>ALIOn</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>AMD</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>ALIN</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>LogMap</td><td>0.79</td><td> 0.62</td><td> 0.5</td><td> 0.39</td><td> 0.31</td><td> 0.28</td></tr>
+<tr><td>KGMatcher+</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>edna</td><td>0.0</td><td> 0.21</td><td> 0.18</td><td> 0.14</td><td> 0.12</td><td> 0.11</td></tr>
+<tr><td>GraphMatcher</td><td>0.94</td><td> 0.65</td><td> 0.51</td><td> 0.39</td><td> 0.32</td><td> 0.28</td></tr>
+<tr><td>TOMATO</td><td>0.0</td><td> 0.06</td><td> 0.07</td><td> 0.1</td><td> 0.17</td><td> 0.33</td></tr>
+</tbody></table>
+
 
 <h4><a name="ra1-M3">ra1-M3</a></h4>
 <p><a href="#crisp-ra">[back to explanation]</a></p>
 
-<img src="eval_data/ra1-M3x.png" alt="ra1-M3">
+<!-- <img src="eval_data/ra1-M3x.png" alt="ra1-M3"> -->
+<table id="tab-ra1-M3" class="display" cellspacing="0" width="80%">
+<thead><tr><th>Matcher</th> <th>Threshold</th> <th>Precision</th> <th>F.5-measure</th> <th>F1-measure</th> <th>F2-measure</th> <th>Recall</th></tr></thead><tbody>
+<tr><td>SEBMatcher</td><td>0.0</td><td> 0.84</td><td> 0.74</td><td> 0.63</td><td> 0.54</td><td> 0.5</td></tr>
+<tr><td>StringEquiv</td><td>0.0</td><td> 0.8</td><td> 0.68</td><td> 0.56</td><td> 0.47</td><td> 0.43</td></tr>
+<tr><td>Matcha</td><td>0.0</td><td> 0.38</td><td> 0.22</td><td> 0.13</td><td> 0.09</td><td> 0.08</td></tr>
+<tr><td>LogMapLt</td><td>0.0</td><td> 0.73</td><td> 0.67</td><td> 0.59</td><td> 0.53</td><td> 0.5</td></tr>
+<tr><td>LSMatch</td><td>0.0</td><td> 0.88</td><td> 0.72</td><td> 0.57</td><td> 0.47</td><td> 0.42</td></tr>
+<tr><td>ATMatcher</td><td>0.0</td><td> 0.74</td><td> 0.69</td><td> 0.62</td><td> 0.56</td><td> 0.53</td></tr>
+<tr><td>ALIOn</td><td>0.0</td><td> 0.75</td><td> 0.51</td><td> 0.34</td><td> 0.26</td><td> 0.22</td></tr>
+<tr><td>AMD</td><td>0.0</td><td> 0.87</td><td> 0.72</td><td> 0.58</td><td> 0.48</td><td> 0.43</td></tr>
+<tr><td>ALIN</td><td>0.0</td><td> 0.88</td><td> 0.75</td><td> 0.61</td><td> 0.52</td><td> 0.47</td></tr>
+<tr><td>LogMap</td><td>0.0</td><td> 0.81</td><td> 0.75</td><td> 0.68</td><td> 0.61</td><td> 0.58</td></tr>
+<tr><td>KGMatcher+</td><td>0.0</td><td> 0.88</td><td> 0.71</td><td> 0.55</td><td> 0.45</td><td> 0.4</td></tr>
+<tr><td>edna</td><td>0.0</td><td> 0.79</td><td> 0.7</td><td> 0.59</td><td> 0.51</td><td> 0.47</td></tr>
+<tr><td>GraphMatcher</td><td>0.0</td><td> 0.8</td><td> 0.74</td><td> 0.67</td><td> 0.6</td><td> 0.57</td></tr>
+<tr><td>TOMATO</td><td>0.0</td><td> 0.09</td><td> 0.11</td><td> 0.16</td><td> 0.29</td><td> 0.63</td></tr>
+</tbody></table>
+
 
 <h4><a name="ra2-M1">ra2-M1</a></h4>
 <p><a href="#crisp-ra">[back to explanation]</a></p>
 
-<img src="eval_data/ra2-M1x.png" alt="ra2-M1">
+<!-- <img src="eval_data/ra2-M1x.png" alt="ra2-M1"> -->
+<table id="tab-ra2-M1" class="display" cellspacing="0" width="80%">
+<thead><tr><th>Matcher</th> <th>Threshold</th> <th>Precision</th> <th>F.5-measure</th> <th>F1-measure</th> <th>F2-measure</th> <th>Recall</th></tr></thead><tbody>
+<tr><td>SEBMatcher</td><td>0.0</td><td> 0.8</td><td> 0.73</td><td> 0.65</td><td> 0.59</td><td> 0.55</td></tr>
+<tr><td>StringEquiv</td><td>0.0</td><td> 0.83</td><td> 0.71</td><td> 0.58</td><td> 0.5</td><td> 0.45</td></tr>
+<tr><td>Matcha</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>LogMapLt</td><td>0.0</td><td> 0.79</td><td> 0.7</td><td> 0.6</td><td> 0.53</td><td> 0.49</td></tr>
+<tr><td>LSMatch</td><td>0.0</td><td> 0.83</td><td> 0.71</td><td> 0.58</td><td> 0.5</td><td> 0.45</td></tr>
+<tr><td>ATMatcher</td><td>0.0</td><td> 0.7</td><td> 0.67</td><td> 0.63</td><td> 0.59</td><td> 0.57</td></tr>
+<tr><td>ALIOn</td><td>0.0</td><td> 0.67</td><td> 0.48</td><td> 0.33</td><td> 0.25</td><td> 0.22</td></tr>
+<tr><td>AMD</td><td>0.0</td><td> 0.82</td><td> 0.71</td><td> 0.59</td><td> 0.5</td><td> 0.46</td></tr>
+<tr><td>ALIN</td><td>0.0</td><td> 0.82</td><td> 0.73</td><td> 0.62</td><td> 0.54</td><td> 0.5</td></tr>
+<tr><td>LogMap</td><td>0.0</td><td> 0.79</td><td> 0.73</td><td> 0.66</td><td> 0.6</td><td> 0.57</td></tr>
+<tr><td>KGMatcher+</td><td>0.0</td><td> 0.83</td><td> 0.7</td><td> 0.57</td><td> 0.48</td><td> 0.43</td></tr>
+<tr><td>edna</td><td>0.0</td><td> 0.82</td><td> 0.72</td><td> 0.61</td><td> 0.52</td><td> 0.48</td></tr>
+<tr><td>GraphMatcher</td><td>0.0</td><td> 0.78</td><td> 0.73</td><td> 0.66</td><td> 0.6</td><td> 0.57</td></tr>
+<tr><td>TOMATO</td><td>0.0</td><td> 0.09</td><td> 0.11</td><td> 0.16</td><td> 0.28</td><td> 0.61</td></tr>
+</tbody></table>
+
 
 <h4><a name="ra2-M2">ra2-M2</a></h4>
 <p><a href="#crisp-ra">[back to explanation]</a></p>
 
-<img src="eval_data/ra2-M2x.png" alt="ra2-M2">
+<!-- <img src="eval_data/ra2-M2x.png" alt="ra2-M2"> -->
+<table id="tab-ra2-M2" class="display" cellspacing="0" width="80%">
+<thead><tr><th>Matcher</th> <th>Threshold</th> <th>Precision</th> <th>F.5-measure</th> <th>F1-measure</th> <th>F2-measure</th> <th>Recall</th></tr></thead><tbody>
+<tr><td>SEBMatcher</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>StringEquiv</td><td>0.0</td><td> 0.07</td><td> 0.05</td><td> 0.03</td><td> 0.02</td><td> 0.02</td></tr>
+<tr><td>Matcha</td><td>0.76</td><td> 0.49</td><td> 0.48</td><td> 0.47</td><td> 0.47</td><td> 0.46</td></tr>
+<tr><td>LogMapLt</td><td>0.0</td><td> 0.24</td><td> 0.24</td><td> 0.23</td><td> 0.22</td><td> 0.22</td></tr>
+<tr><td>LSMatch</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>ATMatcher</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>ALIOn</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>AMD</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>ALIN</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>LogMap</td><td>0.79</td><td> 0.62</td><td> 0.5</td><td> 0.39</td><td> 0.31</td><td> 0.28</td></tr>
+<tr><td>KGMatcher+</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>edna</td><td>0.0</td><td> 0.21</td><td> 0.18</td><td> 0.14</td><td> 0.12</td><td> 0.11</td></tr>
+<tr><td>GraphMatcher</td><td>0.94</td><td> 0.65</td><td> 0.51</td><td> 0.39</td><td> 0.32</td><td> 0.28</td></tr>
+<tr><td>TOMATO</td><td>0.0</td><td> 0.06</td><td> 0.07</td><td> 0.1</td><td> 0.17</td><td> 0.33</td></tr>
+</tbody></table>
+
 
 <h4><a name="ra2-M3">ra2-M3</a></h4>
 <p><a href="#crisp-ra">[back to explanation]</a></p>
 
-<img src="eval_data/ra2-M3x.png" alt="ra2-M3">
+<!-- <img src="eval_data/ra2-M3x.png" alt="ra2-M3"> -->
+<table id="tab-ra2-M3" class="display" cellspacing="0" width="80%">
+<thead><tr><th>Matcher</th> <th>Threshold</th> <th>Precision</th> <th>F.5-measure</th> <th>F1-measure</th> <th>F2-measure</th> <th>Recall</th></tr></thead><tbody>
+<tr><td>SEBMatcher</td><td>0.0</td><td> 0.8</td><td> 0.7</td><td> 0.59</td><td> 0.51</td><td> 0.47</td></tr>
+<tr><td>StringEquiv</td><td>0.0</td><td> 0.76</td><td> 0.64</td><td> 0.52</td><td> 0.43</td><td> 0.39</td></tr>
+<tr><td>Matcha</td><td>0.0</td><td> 0.38</td><td> 0.2</td><td> 0.12</td><td> 0.08</td><td> 0.07</td></tr>
+<tr><td>LogMapLt</td><td>0.0</td><td> 0.68</td><td> 0.62</td><td> 0.54</td><td> 0.48</td><td> 0.45</td></tr>
+<tr><td>LSMatch</td><td>0.0</td><td> 0.83</td><td> 0.68</td><td> 0.53</td><td> 0.44</td><td> 0.39</td></tr>
+<tr><td>ATMatcher</td><td>0.0</td><td> 0.7</td><td> 0.64</td><td> 0.58</td><td> 0.52</td><td> 0.49</td></tr>
+<tr><td>ALIOn</td><td>0.0</td><td> 0.67</td><td> 0.45</td><td> 0.3</td><td> 0.22</td><td> 0.19</td></tr>
+<tr><td>AMD</td><td>0.0</td><td> 0.82</td><td> 0.67</td><td> 0.53</td><td> 0.44</td><td> 0.39</td></tr>
+<tr><td>ALIN</td><td>0.0</td><td> 0.82</td><td> 0.69</td><td> 0.56</td><td> 0.48</td><td> 0.43</td></tr>
+<tr><td>LogMap</td><td>0.0</td><td> 0.77</td><td> 0.71</td><td> 0.63</td><td> 0.57</td><td> 0.53</td></tr>
+<tr><td>KGMatcher+</td><td>0.0</td><td> 0.83</td><td> 0.66</td><td> 0.51</td><td> 0.42</td><td> 0.37</td></tr>
+<tr><td>edna</td><td>0.0</td><td> 0.74</td><td> 0.65</td><td> 0.54</td><td> 0.47</td><td> 0.43</td></tr>
+<tr><td>GraphMatcher</td><td>0.0</td><td> 0.76</td><td> 0.7</td><td> 0.62</td><td> 0.56</td><td> 0.53</td></tr>
+<tr><td>TOMATO</td><td>0.0</td><td> 0.09</td><td> 0.11</td><td> 0.16</td><td> 0.28</td><td> 0.57</td></tr>
+</tbody></table>
 
 <h4><a name="rar2-M1">rar2-M1</a></h4>
 <p><a href="#crisp-ra">[back to explanation]</a></p>
 
-<img src="eval_data/rar2-M1x.png" alt="rar2-M1">
+<!-- <img src="eval_data/rar2-M1x.png" alt="rar2-M1"> -->
+<table id="tab-rar2-M1" class="display" cellspacing="0" width="80%">
+<thead><tr><th>Matcher</th> <th>Threshold</th> <th>Precision</th> <th>F.5-measure</th> <th>F1-measure</th> <th>F2-measure</th> <th>Recall</th></tr></thead><tbody>
+<tr><td>SEBMatcher</td><td>0.0</td><td> 0.79</td><td> 0.73</td><td> 0.66</td><td> 0.6</td><td> 0.57</td></tr>
+<tr><td>StringEquiv</td><td>0.0</td><td> 0.83</td><td> 0.72</td><td> 0.61</td><td> 0.52</td><td> 0.48</td></tr>
+<tr><td>Matcha</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>LogMapLt</td><td>0.0</td><td> 0.78</td><td> 0.71</td><td> 0.62</td><td> 0.56</td><td> 0.52</td></tr>
+<tr><td>LSMatch</td><td>0.0</td><td> 0.83</td><td> 0.72</td><td> 0.61</td><td> 0.52</td><td> 0.48</td></tr>
+<tr><td>ATMatcher</td><td>0.0</td><td> 0.69</td><td> 0.67</td><td> 0.64</td><td> 0.61</td><td> 0.59</td></tr>
+<tr><td>ALIOn</td><td>0.0</td><td> 0.66</td><td> 0.48</td><td> 0.34</td><td> 0.26</td><td> 0.23</td></tr>
+<tr><td>AMD</td><td>0.0</td><td> 0.82</td><td> 0.72</td><td> 0.61</td><td> 0.52</td><td> 0.48</td></tr>
+<tr><td>ALIN</td><td>0.0</td><td> 0.82</td><td> 0.74</td><td> 0.64</td><td> 0.56</td><td> 0.52</td></tr>
+<tr><td>LogMap</td><td>0.0</td><td> 0.78</td><td> 0.74</td><td> 0.68</td><td> 0.63</td><td> 0.6</td></tr>
+<tr><td>KGMatcher+</td><td>0.0</td><td> 0.83</td><td> 0.71</td><td> 0.58</td><td> 0.5</td><td> 0.45</td></tr>
+<tr><td>edna</td><td>0.0</td><td> 0.82</td><td> 0.73</td><td> 0.63</td><td> 0.55</td><td> 0.51</td></tr>
+<tr><td>GraphMatcher</td><td>0.0</td><td> 0.77</td><td> 0.73</td><td> 0.67</td><td> 0.62</td><td> 0.59</td></tr>
+<tr><td>TOMATO</td><td>0.0</td><td> 0.09</td><td> 0.11</td><td> 0.16</td><td> 0.29</td><td> 0.65</td></tr>
+</tbody></table>
+
 
 <h4><a name="rar2-M2">rar2-M2</a></h4>
 <p><a href="#crisp-ra">[back to explanation]</a></p>
 
-<img src="eval_data/rar2-M2x.png" alt="rar2-M2">
+<!-- <img src="eval_data/rar2-M2x.png" alt="rar2-M2"> -->
+<table id="tab-rar2-M2" class="display" cellspacing="0" width="80%">
+<thead><tr><th>Matcher</th> <th>Threshold</th> <th>Precision</th> <th>F.5-measure</th> <th>F1-measure</th> <th>F2-measure</th> <th>Recall</th></tr></thead><tbody>
+<tr><td>SEBMatcher</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>StringEquiv</td><td>0.0</td><td> 0.07</td><td> 0.05</td><td> 0.03</td><td> 0.02</td><td> 0.02</td></tr>
+<tr><td>Matcha</td><td>0.92</td><td> 0.7</td><td> 0.59</td><td> 0.48</td><td> 0.4</td><td> 0.36</td></tr>
+<tr><td>LogMapLt</td><td>0.0</td><td> 0.24</td><td> 0.24</td><td> 0.23</td><td> 0.22</td><td> 0.22</td></tr>
+<tr><td>LSMatch</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>ATMatcher</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>ALIOn</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>AMD</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>ALIN</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>LogMap</td><td>0.79</td><td> 0.62</td><td> 0.51</td><td> 0.4</td><td> 0.32</td><td> 0.29</td></tr>
+<tr><td>KGMatcher+</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>edna</td><td>0.0</td><td> 0.21</td><td> 0.18</td><td> 0.14</td><td> 0.12</td><td> 0.11</td></tr>
+<tr><td>GraphMatcher</td><td>0.94</td><td> 0.65</td><td> 0.52</td><td> 0.4</td><td> 0.33</td><td> 0.29</td></tr>
+<tr><td>TOMATO</td><td>0.0</td><td> 0.06</td><td> 0.07</td><td> 0.1</td><td> 0.17</td><td> 0.33</td></tr>
+</tbody></table>
+
 
 <h4><a name="rar2-M3">rar2-M3</a></h4>
 <p><a href="#crisp-ra">[back to explanation]</a></p>
 
-<img src="eval_data/rar2-M3x.png" alt="rar2-M3">
+<!-- <img src="eval_data/rar2-M3x.png" alt="rar2-M3"> -->
+<table id="tab-rar2-M3" class="display" cellspacing="0" width="80%">
+<thead><tr><th>Matcher</th> <th>Threshold</th> <th>Precision</th> <th>F.5-measure</th> <th>F1-measure</th> <th>F2-measure</th> <th>Recall</th></tr></thead><tbody>
+<tr><td>SEBMatcher</td><td>0.0</td><td> 0.79</td><td> 0.7</td><td> 0.6</td><td> 0.52</td><td> 0.48</td></tr>
+<tr><td>StringEquiv</td><td>0.0</td><td> 0.76</td><td> 0.65</td><td> 0.53</td><td> 0.45</td><td> 0.41</td></tr>
+<tr><td>Matcha</td><td>0.0</td><td> 0.37</td><td> 0.2</td><td> 0.12</td><td> 0.08</td><td> 0.07</td></tr>
+<tr><td>LogMapLt</td><td>0.0</td><td> 0.68</td><td> 0.62</td><td> 0.56</td><td> 0.5</td><td> 0.47</td></tr>
+<tr><td>LSMatch</td><td>0.0</td><td> 0.83</td><td> 0.69</td><td> 0.55</td><td> 0.46</td><td> 0.41</td></tr>
+<tr><td>ATMatcher</td><td>0.0</td><td> 0.69</td><td> 0.64</td><td> 0.59</td><td> 0.54</td><td> 0.51</td></tr>
+<tr><td>ALIOn</td><td>0.0</td><td> 0.66</td><td> 0.44</td><td> 0.3</td><td> 0.22</td><td> 0.19</td></tr>
+<tr><td>AMD</td><td>0.0</td><td> 0.82</td><td> 0.68</td><td> 0.55</td><td> 0.46</td><td> 0.41</td></tr>
+<tr><td>ALIN</td><td>0.0</td><td> 0.82</td><td> 0.7</td><td> 0.57</td><td> 0.48</td><td> 0.44</td></tr>
+<tr><td>LogMap</td><td>0.0</td><td> 0.76</td><td> 0.71</td><td> 0.64</td><td> 0.59</td><td> 0.56</td></tr>
+<tr><td>KGMatcher+</td><td>0.0</td><td> 0.83</td><td> 0.67</td><td> 0.52</td><td> 0.43</td><td> 0.38</td></tr>
+<tr><td>edna</td><td>0.0</td><td> 0.74</td><td> 0.66</td><td> 0.56</td><td> 0.49</td><td> 0.45</td></tr>
+<tr><td>GraphMatcher</td><td>0.0</td><td> 0.75</td><td> 0.7</td><td> 0.63</td><td> 0.58</td><td> 0.55</td></tr>
+<tr><td>TOMATO</td><td>0.0</td><td> 0.09</td><td> 0.11</td><td> 0.16</td><td> 0.28</td><td> 0.6</td></tr>
+</tbody></table>
+
 
 <h4><a name="ref-comparison">Comparison of OAEI 2021 and 2022</a></h4>
 <p>Table below summarizes performance results of tools that participated in the last 2 years of OAEI Conference track with regard to reference alignment rar2.</p>
@@ -146,8 +338,7 @@ All tools are visualized in terms of their performance regarding an average F1-m
 </p>
 <img src="eval_data/triangular_rar2_M3_2022x.png" alt="precision/recall triangular graph for conference and F1-measure based on rar2-M3">
 
-<h4><a name="discussion">Discussion for Evaluation Based on Crisp Reference Alignments</a></h4>
-With regard to two baselines we can group tools according to matcher's position (above best edna baseline, above StringEquiv baseline, below StringEquiv baseline). Regarding tools position, there is slight difference between ra1-M3 and ra2-M3. The first six positions remain unchanged. In ra1-M3, ra2-M3 and rar2-M3, there are six matchers above edna baseline (ALIN, ATMatcher, GraphMatcher, LogMap, LogMapLt, and SEBMatcher), two matchers above StringEquiv baseline (AMD, LSMatch), and three matchers below StringEquiv baseline (ALIOn, KGMatcher+, and Matcha). Since rar2 is not only consistency violation free (as ra2) but also conservativity violation free, we consider the rar2 as main reference alignment for this year. It will also be used within the synthesis paper.
+<h4><a name="discussion">Discussion for Evaluation Based on Crisp Reference Alignments</a></h4>With regard to two baselines we can group tools according to matcher's position (above best edna baseline, above StringEquiv baseline, below StringEquiv baseline). Regarding tools position, there is slight difference between ra1-M3 and ra2-M3. The first six positions remain unchanged. In ra1-M3, ra2-M3 and rar2-M3, there are six matchers above edna baseline (ALIN, ATMatcher, GraphMatcher, LogMap, LogMapLt, and SEBMatcher), two matchers above StringEquiv baseline (AMD, LSMatch), and four matchers below StringEquiv baseline (ALIOn, KGMatcher+, TOMATO, and Matcha). Since rar2 is not only consistency violation free (as ra2) but also conservativity violation free, we consider the rar2 as main reference alignment for this year. It will also be used within the synthesis paper.
 </p>
 <p>
 Based on the evaluation variants M1 and M2, seven matchers (AMD, ALIN, ALIOn, ATMatcher, KGMatcher+, LSMatch, and SEBMatcher) do not match properties at all. On the other side, Matcha does not match classes at all, while it dominates in matching properties. 

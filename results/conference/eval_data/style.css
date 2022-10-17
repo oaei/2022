@@ -113,11 +113,11 @@ tr.header td  {
 }
 
 tr.odd td  { 
-    background-color: #FFD; 
+    background-color: #F0F8FF; 
 }
 
 tr.even td  { 
-    background-color: #FDF 
+    background-color: #87CEFA; 
 }
 
 tr.break td  { 
