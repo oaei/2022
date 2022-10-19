@@ -47,13 +47,13 @@ We have conducted an evaluation based on the blind data set. This data set inclu
 
 <h2>Participants</h2>
 
-<p>This year, 7 systems have registered to participate in the MultiFarm track: AMD, CIDER-LM, LSMatch, LSMatch Multilingual, LogMap, LogMapLt and Matcher. The number of participating tools increased with respect to the last 4 campains (6 in 2021, 6 in 2020, 5 in 2019, 6 in 2018, 8 in 2017, 7 in 2016, 5 in 2015, 3 in 2014, 7 in 2013, and 7 in 2012). This year, we lost the participation of ALOD2Vec, AML, ATMatcher and Wiktionary. But we received new participation from AMD, CIDER-LM, LSMatch and LSMatch Multilingual. The reader can refer to the OAEI papers for a detailed description of the strategies adopted by each system.</p>
+<p>This year, 6 systems have registered to participate in the MultiFarm track: AMD, CIDER-LM, LSMatch, LSMatch Multilingual, LogMap and LogMapLt. The number of participating tools is stable with respect to the last 4 campaigns (6 in 2021, 6 in 2020, 5 in 2019, 6 in 2018, 8 in 2017, 7 in 2016, 5 in 2015, 3 in 2014, 7 in 2013, and 7 in 2012). This year, we lost the participation of ALOD2Vec, AML, ATMatcher and Wiktionary. But we received new participation from AMD, CIDER-LM, LSMatch and LSMatch Multilingual. The reader can refer to the OAEI papers for a detailed description of the strategies adopted by each system.</p>
 
 <h2>Evaluation results</h2>
 
 <h4>Execution setting and runtime</h4>
 
-<p>The systems have been executed on a Ubuntu Linux machine configured with 32GB of RAM running under a Intel Core CPU 2.00GHz x8 processors. All measurements are based on a single run. As for each campaign, we observed large differences in the time required for a system to complete the 55 x 24 matching tasks: CIDER-LM (157 minutes), LSMatch (33 min),  LSMatch Multilingual (69 min), LogMap (9 minutes), LogMapLt (175 minutes) and Matcher (2 minutes). When we compare the times to the last year's campain, we can see that LogMap has the stable 9 min execution whereas LogMapLt improved the timing from 212 min to 175 min. Since the other tools are participating first time their timings are not comparable. These measurements are only indicative of the time the systems require for finishing the task in a common environment.
+<p>The systems have been executed on a Ubuntu Linux machine configured with 32GB of RAM running under a Intel Core CPU 2.00GHz x8 processors. All measurements are based on a single run. As for each campaign, we observed large differences in the time required for a system to complete the 55 x 24 matching tasks: CIDER-LM (157 minutes), LSMatch (33 min),  LSMatch Multilingual (69 min), LogMap (9 minutes) and LogMapLt (175 minutes). When we compare the times to the last year's campain, we can see that LogMap has the stable 9 min execution whereas LogMapLt improved the timing from 212 min to 175 min. Since the other tools are participating first time their timings are not comparable. These measurements are only indicative of the time the systems require for finishing the task in a common environment.
 </p>
 
 <h3>Overall results</h3>
@@ -137,21 +137,11 @@ We have conducted an evaluation based on the blind data set. This data set inclu
 </tr>
 
 
-<!-- ****************************** -->
-<tr class="even">
-<td>Matcher</td>
-<td  style="text-align:center" >~2</td> <!--time-->
-
-<td  style="text-align:center" >.00082 </td> <!--p-->
-<td  style="text-align:center" >.000082 </td> <!--f-->
-<td  style="text-align:center" >.000043 </td> <!--r-->
-
-</tr>
 </tbody>
 <caption> </caption>
 </table>
 
-<p>CIDER-LM, LSMatch, LSMatch Multilingual, LogMap, LogMapLt and Matcher have participated this year. LSMatch Multilingual outperforms all other systems in terms of F-measure (0.47) whereas CIDER-LM outperforms all other systems in terms of Recall (0.58) and LogMap outperforms all other systems in terms of Precision (0.72)</p>
+<p>CIDER-LM, LSMatch, LSMatch Multilingual, LogMap, LogMapLt and AMD have participated this year. LSMatch Multilingual outperforms all other systems in terms of F-measure (0.47) whereas CIDER-LM outperforms all other systems in terms of Recall (0.58) and LogMap outperforms all other systems in terms of Precision (0.72)</p>
 
 
 <h2>Conclusions</h2>
