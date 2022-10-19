@@ -290,14 +290,12 @@ Below is a graph showing the F-measure, precision, and recall of the different a
 and continuous uncertain (c) metrics, along with a table containing the same information. The results from this year show that more systems are assigning
 nuanced confidence values to the matches they produce.
 </p>
-<img src="eval_data/uncertainGraphx.png" alt="graph for uncertain reference alignment based evalation">
-<img src="eval_data/uncra1-M3x.png" alt="results for uncertain reference alignment based evalation">
+<img src="eval_data/uncertainGraphy.png" alt="graph for uncertain reference alignment based evalation">
+<img src="eval_data/uncra1-M3y.png" alt="results for uncertain reference alignment based evalation">
 
 
 <p>
-This year, out of the 11 alignment systems, 7 (ALIN, ALION, AMD, KGMatcher+,
-LogMapLt, LSMatch, SEBMatcher) use 1.0 as the confidence value
-for all matches they identify. The remaining 4 systems (ATMatcher, GraphMatcher, LogMap, Matcha) have a wide variation of confidence values.
+This year, out of the 12 alignment systems, 8 (ALIN, ALION, AMD, KGMatcher+, LogMapLt, LSMatch, SEBMatcher, TOMATO) use 1.0 as the confidence value for all matches they identify. The remaining 4 systems (ATMatcher, GraphMatcher, LogMap, Matcha) have a wide variation of confidence values.
 </p>
 
 <h4><a name="uncdiscussion">Discussion for Evaluation Based on the Uncertain Reference Alignments</a></h4>
@@ -342,6 +340,9 @@ two entities have low string similarity, for example, “hasBid” and “hasPar
 similarity over 0.63 and “addedBy” and “awarded by” also have similarity over
 0.66. Reasonably, it achieves slightly better recall from sharp to discrete case
 (13%), but the precision and F-measure both drop slightly.
+TOMATO returns better recall in both discrete and continuous cases. But the precision is significantly
+lower that other systems, because it outputs multiple matches for same
+entity and assigns the confidence value as 1.0.
 </p>
 
 <h3><a name="logical">Evaluation Based on Logical Reasoning</a></h3>
