@@ -33,7 +33,7 @@ do not hesitate to contact us (for the mail see below in the last paragraph on t
 <h2>Experimental setting</h2>
 
 <p>
-We have conducted an evaluation based on the blind data set. This data set includes the matching tasks involving the edas and ekaw ontologies (resulting in 55 x 24 tasks). Participants were able to test their systems on the open subset of tasks, available via the SEALS repository. The open subset counts on 45 x 25 tasks and it does not include Italian translations. 
+We have conducted an evaluation based on the blind data set. This data set includes the matching tasks involving the edas and ekaw ontologies (resulting in 55 x 24 tasks). Participants were able to test their systems on the open subset of tasks. The open subset counts on 45 x 25 tasks and it does not include Italian translations. 
 </p>
 
 <p>We distinguish two types of matching tasks : </p>
@@ -47,13 +47,13 @@ We have conducted an evaluation based on the blind data set. This data set inclu
 
 <h2>Participants</h2>
 
-<p>This year, 6 systems have registered to participate in the MultiFarm track: AMD, CIDER-LM, LSMatch, LSMatch Multilingual, LogMap and LogMapLt. The number of participating tools is stable with respect to the last 4 campaigns (6 in 2021, 6 in 2020, 5 in 2019, 6 in 2018, 8 in 2017, 7 in 2016, 5 in 2015, 3 in 2014, 7 in 2013, and 7 in 2012). This year, we lost the participation of ALOD2Vec, AML, ATMatcher and Wiktionary. But we received new participation from AMD, CIDER-LM, LSMatch and LSMatch Multilingual. The reader can refer to the OAEI papers for a detailed description of the strategies adopted by each system.</p>
+<p>This year, 5 systems have registered to participate in the MultiFarm track: CIDER-LM, LSMatch, LSMatch Multilingual, LogMap and LogMapLt. The number of participating tools is similar with respect to the last 4 campaigns (6 in 2021, 6 in 2020, 5 in 2019, 6 in 2018, 8 in 2017, 7 in 2016, 5 in 2015, 3 in 2014, 7 in 2013, and 7 in 2012). This year, we lost the participation of ALOD2Vec, AML, ATMatcher and Wiktionary. But we received new participation from CIDER-LM, LSMatch and LSMatch Multilingual. The reader can refer to the OAEI papers for a detailed description of the strategies adopted by each system.</p>
 
 <h2>Evaluation results</h2>
 
 <h4>Execution setting and runtime</h4>
 
-<p>The systems have been executed on a Ubuntu Linux machine configured with 32GB of RAM running under a Intel Core CPU 2.00GHz x8 processors. All measurements are based on a single run. As for each campaign, we observed large differences in the time required for a system to complete the 55 x 24 matching tasks: CIDER-LM (157 minutes), LSMatch (33 min),  LSMatch Multilingual (69 min), LogMap (9 minutes) and LogMapLt (175 minutes). When we compare the times to the last year's campain, we can see that LogMap has the stable 9 min execution whereas LogMapLt improved the timing from 212 min to 175 min. Since the other tools are participating first time their timings are not comparable. These measurements are only indicative of the time the systems require for finishing the task in a common environment.
+<p>The systems have been executed on a Ubuntu Linux machine configured with 32GB of RAM running under a Intel Core CPU 2.00GHz x8 processors. All measurements are based on a single run. As for each campaign, we observed large differences in the time required for a system to complete the 55 x 24 matching tasks: CIDER-LM (157 minutes), LSMatch (33 min),  LSMatch Multilingual (69 min), LogMap (9 minutes) and LogMapLt (175 minutes). When we compare the times to the last year's campaign, we can see that LogMap has the stable 9 min execution whereas LogMapLt improved the timing from 212 min to 175 min. Since the other tools are participating first time their timings are not comparable. These measurements are only indicative of the time the systems require for finishing the task in a common environment.
 </p>
 
 <h3>Overall results</h3>
@@ -141,12 +141,12 @@ We have conducted an evaluation based on the blind data set. This data set inclu
 <caption> </caption>
 </table>
 
-<p>CIDER-LM, LSMatch, LSMatch Multilingual, LogMap, LogMapLt and AMD have participated this year. LSMatch Multilingual outperforms all other systems in terms of F-measure (0.47) whereas CIDER-LM outperforms all other systems in terms of Recall (0.58) and LogMap outperforms all other systems in terms of Precision (0.72)</p>
+<p>CIDER-LM, LSMatch, LSMatch Multilingual, LogMap, and LogMapLt have participated this year. LSMatch Multilingual outperforms all other systems in terms of F-measure (0.47) whereas CIDER-LM outperforms all other systems in terms of Recall (0.58) and LogMap outperforms all other systems in terms of Precision (0.72)</p>
 
 
 <h2>Conclusions</h2>
 
-<p>It is seen that we similar different numbers of systems each year participating to the campain through the years. However, there is a dynamicity of the tools, such that, each year participating tools vary. In 2022, we had 7 systems participating to the campain where 5 of them were new systems and 2 of them were long-term participating systems. As observed in several campaigns, still, all systems privilege precision in detriment to recall (recall below 0.50) and the results are below the ones obtained for the Conference original dataset.</p>
+<p>It is seen that we similar different numbers of systems each year participating to the campaign through the years. However, there is a dynamicity of the tools, such that, each year participating tools vary. In 2022, we had 7 systems participating to the campain where 5 of them were new systems and 2 of them were long-term participating systems. As observed in several campaigns, still, all systems privilege precision in detriment to recall (recall below 0.50) and the results are below the ones obtained for the Conference original dataset.</p>
 
 <h3>References</h3>
 
